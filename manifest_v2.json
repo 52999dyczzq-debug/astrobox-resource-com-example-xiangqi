@@ -3,7 +3,7 @@
     "id": "com.example.xiangqi",
     "restype": "quick_app",
     "name": "腕上象棋(超强 AI，完全免费)",
-    "description": "腕上象棋是为小米手环 pro设计的一款快应用\n\n• 木质质感：木纹棋盘、红木边框、立体楷书棋子\n• 走位提示：点选棋子即可看到能走的位置\n• 规则完备：蹩马腿、塞象眼、飞将、禁送将等自动判断\n• 胜负判定：将军提示，绝杀与困毙自动判胜\n• 震动反馈：落子、吃子、将军有触感提示\n• 轻松纠错：支持悔棋，重开需点两次防误触\n人机分为三档:快棋,高手,大师; 人机等级越高,思考层数越多，思考时间越长。",
+    "description": "腕上象棋是为小米手环 pro设计的一款快应用\n\n• 木质质感：木纹棋盘、红木边框、立体楷书棋子\n• 走位提示：点选棋子即可看到能走的位置\n• 规则完备：蹩马腿、塞象眼、飞将、禁送将等自动判断\n• 胜负判定：将军提示，绝杀与困毙自动判胜\n• 震动反馈：落子、吃子、将军有触感提示\n• 轻松纠错：支持悔棋，重开需点两次防误触\n人机分为三档:快棋,高手,大师,宗师; 人机等级越高,思考层数越多，思考时间越长。",
     "preview": [
       "media/1000006938.png",
       "media/1000006930.png",
@@ -21,14 +21,14 @@
   "links": [],
   "downloads": {
     "xmb10p": {
-      "version": "1.1.1",
-      "file_name": "downloads/xiangqi-band10pro-1_1_1.rpk",
-      "versionCode": 3
+      "version": "1.4.1",
+      "file_name": "downloads/xiangqi-band10pro-1_4_1.rpk",
+      "versionCode": 8
     },
     "xmb9p": {
-      "version": "1.1.1",
-      "file_name": "downloads/xiangqi-band10pro-1_1_1.rpk",
-      "versionCode": 3
+      "version": "1.4.1",
+      "file_name": "downloads/xiangqi-band10pro-1_4_1.rpk",
+      "versionCode": 8
     }
   },
   "ext": {}
